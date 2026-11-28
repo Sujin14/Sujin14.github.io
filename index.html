@@ -323,7 +323,7 @@ body::before{content:"";position:fixed;inset:-10%;z-index:0;pointer-events:none;
       <div class="cta">
         <a class="btn pri" href="#work">Explore work</a>
         <button class="btn sec" type="button" data-connect>Let's talk</button>
-        <a class="btn sec" href="https://drive.google.com/file/d/1qGv7ToFXACV05aRWQx-MQtoL_bIStpGy/view?usp=sharing" target="_blank" rel="noopener">Résumé ↓</a>
+        <a class="btn sec" href="https://drive.google.com/file/d/1WavlVQxSjDfUnngyMXsnAce6cLVEG63S/view?usp=sharing" target="_blank" rel="noopener">Resume ↓</a>
       </div>
     </div>
     <div class="vid">
@@ -350,9 +350,9 @@ body::before{content:"";position:fixed;inset:-10%;z-index:0;pointer-events:none;
         <p>Flutter developer who built and shipped two fintech products as the sole developer at a startup: a live family pocket-money app on Google Play and a multi-tenant school-savings SaaS. Strong in Flutter/Dart (Clean Architecture, Riverpod, BLoC), with working experience in FastAPI, PostgreSQL, and AWS.</p>
         <p>Comfortable owning the full lifecycle: architecture, features, deployment, compliance, and release.</p>
         <div class="cta">
-          <a class="btn pri sm" href="https://drive.google.com/file/d/1qGv7ToFXACV05aRWQx-MQtoL_bIStpGy/view?usp=sharing" target="_blank" rel="noopener">Résumé ↓</a>
+          <a class="btn pri sm" href="https://drive.google.com/file/d/1WavlVQxSjDfUnngyMXsnAce6cLVEG63S/view?usp=sharing" target="_blank" rel="noopener">Resume ↓</a>
           <a class="btn sec sm" href="https://github.com/Sujin14" target="_blank" rel="noopener">GitHub ↗</a>
-          <a class="btn sec sm" href="https://www.linkedin.com/in/sujin-k-suresh-1200b7285/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn sec sm" href="https://www.linkedin.com/in/sujin-k-suresh/" target="_blank" rel="noopener">LinkedIn ↗</a>
         </div>
       </div>
       <div class="lan-col" id="lanCol">
@@ -468,7 +468,7 @@ body::before{content:"";position:fixed;inset:-10%;z-index:0;pointer-events:none;
         <div class="soc">
           <button class="btn pri" type="button" data-connect>Send a message</button>
           <a class="btn sec" href="https://github.com/Sujin14" target="_blank" rel="noopener">GitHub ↗</a>
-          <a class="btn sec" href="https://www.linkedin.com/in/sujin-k-suresh-1200b7285/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn sec" href="https://www.linkedin.com/in/sujin-k-suresh/" target="_blank" rel="noopener">LinkedIn ↗</a>
         </div>
       </div>
       <div class="badge" aria-hidden="true"><svg viewBox="0 0 150 150"><defs><path id="cp" d="M75 75m-56 0a56 56 0 1 1 112 0a56 56 0 1 1-112 0"/></defs><text><textPath href="#cp">say hello · say hello · say hello · </textPath></text></svg><b>↗</b></div>
@@ -523,7 +523,7 @@ const lineIcon=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="#0d0d0d" stroke-
 const BRANDGLOW={flutter:'#02569b',dart:'#0175c2',python:'#3776ab',fastapi:'#009688',postgres:'#336791',redis:'#dc382d',aws:'#ff9900',actions:'#2088ff',nginx:'#009639',firebase:'#ffca28',git:'#f05032',figma:'#a259ff',vscode:'#007acc',kotlin:'#7f52ff',pytest:'#0a9edc',razorpay:'#0c2451',whatsapp:'#25d366'};
 const logoSvg=k=>{let s=LOGOS[k];if(!s)return '';if(k==='razorpay'||k==='whatsapp')s=s.replace('<svg','<svg fill="'+BRANDGLOW[k]+'"');return s.replace(/<svg/,'<svg role="img" focusable="false"');};
 
-/* ---------- data (everything comes from the résumé) ---------- */
+/* ---------- data (everything comes from the resume) ---------- */
 const FAMS=['Mobile','Backend','Firebase','Cloud & DevOps','Integrations','Testing & Tools','Fundamentals'];
 const FA='Finsl Family App',FS='Finsl for Schools',YF='YeetFit',YC='YeetCoach',KI='Kitchenary',ZP='Z Play';
 // [name, symbol, family, logo key, line icon, used in]
@@ -546,10 +546,10 @@ const SK=[
 const WORK=[
 {n:'01',k:'Live on Google Play · 2026',t:'Finsl Family App',d:'UPI-based pocket money, chores, and rewards for families. Sole developer across Flutter, FastAPI, and AWS.',f:['OTP parent auth and child onboarding','Chore management, XP and level progression','UPI scan-and-pay with parent approval','Static vs. dynamic QR handling','Kotlin listener for UPI gift-payment notifications','DLT SMS registration for OTP delivery','243 Flutter and 227 backend tests'],tech:[['flutter','Flutter'],['fastapi','FastAPI'],['aws','AWS'],['postgres','PostgreSQL'],['redis','Redis'],['kotlin','Kotlin']],links:[['View on Google Play ↗','https://play.google.com/store/apps/details?id=com.finsl.finsl',1]],ui:'family',icon:'finsl.png'},
 {n:'02',k:'Multi-tenant SaaS · Pilot-ready',t:'Finsl for Schools',d:'Multi-tenant SaaS for weekly student savings, with parents paying via UPI. Sole developer; pilot-ready.',f:['Tenant isolation and role-based access: admin, accountant, teacher, principal','AWS Textract OCR reads UTR, amount and payee','UTR format, amount cap, fuzzy name match and dedup rules','WhatsApp Business reminders on a weekly job','Single-use JWT password reset tokens','CI/CD with auto-migrations on AWS','675 backend and 368 Flutter widget tests'],tech:[['flutter','Flutter Web'],['fastapi','FastAPI'],['aws','AWS'],['whatsapp','WhatsApp API'],['nginx','nginx'],['actions','GitHub Actions']],links:[['Visit school-os.finsl.co ↗','https://school-os.finsl.co',1]],ui:'school',icon:'finsl-schools.png'},
-{n:'03',k:'Flutter · Personal project',t:'YeetFit',d:'Fitness and coaching app with health tracking, an AI coach, and live audio and video calls with a personal coach, on a Firebase backend. Built with Clean Architecture, Riverpod and GoRouter.',f:['Food, water, sleep, steps (Health Connect), weight and mood tracking','Daily recovery score, challenges with leaderboards and live group sessions','AI coach chat and meal-photo scanning with Gemini via Cloud Functions','1:1 WebRTC audio and video calls with a native Kotlin lock-screen call screen','Call-readiness checks across Android OEM skins','Coach chat with multi-select delete for me'],tech:[['flutter','Flutter'],['firebase','Firebase'],['kotlin','Kotlin']],links:[['Download APK ↓','https://apkpure.net/yeetfit/com.sujin.yeetfit',1],['View on GitHub ↗','https://github.com/Sujin14/yeetfit',0],['APK ↗','https://apkpure.net/yeetfit/com.sujin.yeetfit',0]],ui:'fit',icon:'yeetfit_logo.webp'},
+{n:'03',k:'Flutter · Personal project',t:'YeetFit',d:'Fitness and coaching app with health tracking, an AI coach, and live audio and video calls with a personal coach, on a Firebase backend. Built with Clean Architecture, Riverpod and GoRouter.',f:['Food, water, sleep, steps (Health Connect), weight and mood tracking','Daily recovery score, challenges with leaderboards and live group sessions','AI coach chat and meal-photo scanning with Gemini via Cloud Functions','1:1 WebRTC audio and video calls with a native Kotlin lock-screen call screen','Call-readiness checks across Android OEM skins','Coach chat with multi-select delete for me'],tech:[['flutter','Flutter'],['firebase','Firebase'],['kotlin','Kotlin']],links:[['Download APK ↓','https://apkpure.net/yeetfit/com.sujin.yeetfit',1],['View on GitHub ↗','https://github.com/Sujin14/yeetfit',0]],ui:'fit',icon:'yeetfit_logo.webp'},
 {n:'04',k:'Flutter · Personal project',t:'YeetCoach',d:'The coach companion to YeetFit, sharing its Firebase backend: manage clients, build plans, run group sessions and take calls.',f:['Client requests and client profiles','Workout and diet plan builder','Group session scheduling','Client recovery analytics with week and month views','Chat inbox with unread counts and delete for me','Native Kotlin call handling with instant cold-start answering'],tech:[['flutter','Flutter'],['firebase','Firebase'],['kotlin','Kotlin']],links:[['Download APK ↓','https://apkpure.net/yeetcoach/com.sujin.yeetcoach',1],['View on GitHub ↗','https://github.com/Sujin14/yeetcoach',0]],ui:'coach',icon:'yeetcoach_icon.png'},
 {n:'05',k:'Flutter · Personal project',t:'Kitchenary',d:'A free recipe app for India that takes you from learning a dish to ordering its ingredients to cooking it hands-free with timers.',f:['MVC with Provider and dependency-injected services','Offline-first recipe cache built as a decorator','Cooking-mode timers that survive backgrounding, suggested from step text','Ingredient scaler and deduplicated shopping list','Guided ordering through Blinkit, Zepto, Swiggy Instamart and BigBasket deep links','Material 3 theming with light and dark modes'],tech:[['flutter','Flutter'],['dart','Dart']],links:[['Download APK ↓','https://apkpure.net/kitchenary/app.kitchenary.kitchenary',1],['View on GitHub ↗','https://github.com/Sujin14/kitchenary',0]],ui:'kitchen',icon:'kitchenary.png'},
-{n:'06',k:'Flutter · Personal project',t:'Z Play',d:'Offline music player with background playback and lock-screen controls, rebuilt with feature-first MVVM and a Material 3 redesign.',f:['Background playback with just_audio and audio_service','Lock-screen and notification controls','Sleep timer and 10-second seek','Repeat and shuffle saved across restarts','Playlists and favourites in Hive','Feature-first MVVM architecture'],tech:[['flutter','Flutter'],['dart','Dart']],links:[['Download APK ↓','https://apkpure.net/z-play/com.sujin.musicplayer',1],['View on GitHub ↗','https://github.com/Sujin14/Z-Play',0],['APK ↗','https://apkpure.net/z-play/com.sujin.musicplayer',0]],ui:'music',icon:'app_icon.jpeg'}
+{n:'06',k:'Flutter · Personal project',t:'Z Play',d:'Offline music player with background playback and lock-screen controls, rebuilt with feature-first MVVM and a Material 3 redesign.',f:['Background playback with just_audio and audio_service','Lock-screen and notification controls','Sleep timer and 10-second seek','Repeat and shuffle saved across restarts','Playlists and favourites in Hive','Feature-first MVVM architecture'],tech:[['flutter','Flutter'],['dart','Dart']],links:[['Download APK ↓','https://apkpure.net/z-play/com.sujin.musicplayer',1],['View on GitHub ↗','https://github.com/Sujin14/Z-Play',0]],ui:'music',icon:'app_icon.jpeg'}
 ];
 const UI={
  family:'<div class="mini"><b style="font-size:13px">Today\'s chores</b><div class="row"><i class="dot f"></i>Make the bed<span style="margin-left:auto">+20 XP</span></div><div class="row"><i class="dot"></i>Homework<span style="margin-left:auto">+30 XP</span></div><div class="row"><i class="dot"></i>Water the plants<span style="margin-left:auto">+10 XP</span></div><div class="bt">Scan to pay</div></div>',
@@ -620,7 +620,7 @@ table.innerHTML=SK.map((s,i)=>`<button class="el" type="button" data-i="${i}" da
 const els=$$('.el',table);
 function show(i){const s=SK[i];els.forEach((e,j)=>e.classList.toggle('sel',j===i));
  const logo=s[3]?logoSvg(s[3]):lineIcon(s[4]);const glow=s[3]?BRANDGLOW[s[3]]+'22':'#e9e6e0';
- insp.innerHTML=`<div class="logo pop" style="--glow:${glow}">${logo}</div><p class="fam">${String(i+1).padStart(2,'0')} · ${FAMS[s[2]]}</p><h4>${s[0]}</h4><p>${s[5].length?'Used in:':'Listed in my résumé skills.'}</p>${s[5].length?`<div class="used">${s[5].map(p=>`<span>${p}</span>`).join('')}</div>`:''}`}
+ insp.innerHTML=`<div class="logo pop" style="--glow:${glow}">${logo}</div><p class="fam">${String(i+1).padStart(2,'0')} · ${FAMS[s[2]]}</p><h4>${s[0]}</h4><p>${s[5].length?'Used in:':'Listed in my resume skills.'}</p>${s[5].length?`<div class="used">${s[5].map(p=>`<span>${p}</span>`).join('')}</div>`:''}`}
 els.forEach((e,i)=>{e.addEventListener('mouseenter',()=>show(i));e.addEventListener('focus',()=>show(i));e.addEventListener('click',()=>show(i))});
 show(0);
 chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;fam=+b.dataset.f;$$('.chip',chips).forEach(c=>c.classList.toggle('on',c===b));els.forEach(el=>el.classList.toggle('dim',fam>-1&&+el.dataset.f!==fam))});
